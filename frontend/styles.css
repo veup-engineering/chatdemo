@@ -1,0 +1,80 @@
+/* ---- Basic page layout ---- */
+body { font-family: Arial, sans-serif; margin: 2rem; }
+
+/* ---- Floating button ---- */
+.chat-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #0069ff;
+  color: white;
+  font-size: 1.6rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+  z-index: 1000;
+}
+
+/* ---- Modal container ---- */
+.chat-modal {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 340px;
+  max-height: 70vh;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 999;
+}
+
+/* Hide with the .hidden class */
+.hidden { display: none; }
+
+/* Header */
+.chat-header {
+  background: #0069ff;
+  color: white;
+  padding: 8px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.chat-header button { background: transparent; border: none; color: white; cursor: pointer; }
+
+/* Body (scrollable) */
+.chat-body {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 0.94rem;
+}
+.msg { margin: 8px 0; line-height: 1.4; }
+.msg.user { text-align: right; color: #0069ff; }
+.msg.assistant { text-align: left; color: #333; }
+
+/* Input area */
+.chat-input {
+  display: flex;
+  border-top: 1px solid #e0e0e0;
+}
+.chat-input input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  font-size: 0.94rem;
+}
+.chat-input button {
+  background: #0069ff;
+  color: white;
+  border: none;
+  padding: 0 16px;
+  cursor: pointer;
+}
+.chat-input input:focus { outline: none; }

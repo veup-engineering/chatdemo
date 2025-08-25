@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo – Floating Chat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- The rest of your demo page would go here -->
+  <h1>Demo Page with Knowledge‑Base Navigation</h1>
+  <p>… (your existing UI) …</p>
+
+  <!-- ==== Floating Chat Button ==== -->
+  <button id="chat-toggle"
+          class="chat-toggle"
+          title="Open chat">
+    💬
+  </button>
+
+  <!-- ==== Chat Modal (initially hidden) ==== -->
+  <div id="chat-modal" class="chat-modal hidden">
+    <div class="chat-header">
+      <span>Assistant</span>
+      <button id="chat-close" title="Close">✖</button>
+    </div>
+    <div id="chat-body" class="chat-body"></div>
+    <div class="chat-input">
+      <input id="chat-input" type="text" placeholder="Ask something..." autocomplete="off"/>
+      <button id="chat-send">Send</button>
+    </div>
+  </div>
+
+  <script src="chat-widget.js"></script>
+</body>
+</html>
